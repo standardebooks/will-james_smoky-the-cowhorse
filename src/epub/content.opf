@@ -32,12 +32,12 @@
 		<dc:title id="title">Smoky the Cowhorse</dc:title>
 		<meta property="file-as" refines="#title">Smoky the Cowhorse</meta>
 		<dc:subject id="subject-1">Horses--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-2">Horses--Fiction</dc:subject>
-		<dc:subject id="subject-3">West (U.S.)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008105783</meta>
+		<dc:subject id="subject-2">Horses--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008105773</meta>
+		<dc:subject id="subject-3">West (U.S.)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh85146287</meta>
 		<meta property="schema:genre">Children’s</meta>
